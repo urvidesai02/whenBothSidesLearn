@@ -1,7 +1,6 @@
 # When Both Sides Learn
 
 **Learning market makers vs. learning informed traders in a repeated Kyle market.**
-CS598 final project, Rutgers University–New Brunswick, December 2026.
 
 Kyle (1985) shows how an insider's private information enters prices when the insider and the market maker are fully rational. This project asks what happens when both sides learn instead. An insider and a market maker learn by Q-learning (and DQN) in a repeated, discretised Kyle market. Every outcome is checked against exact grid benchmarks and exact equilibrium tests (NashConv by value iteration, continuation tests, impulse responses).
 
